@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-json2video",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Programmatically create and edit videos.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-json2video",
